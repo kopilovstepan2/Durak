@@ -1,0 +1,38 @@
+* { margin: 0; padding: 0; box-sizing: border-box; }
+body { font-family: 'Segoe UI', Arial, sans-serif; background: #1a3320; color: #e0d5b7; min-height: 100vh; overflow-x: hidden; touch-action: manipulation; user-select: none; -webkit-user-select: none; }
+#app { width: 100%; max-width: 500px; margin: 0 auto; padding: 10px; min-height: 100vh; display: flex; flex-direction: column; }
+h1 { text-align: center; margin: 10px 0; color: #f0c040; font-size: 28px; }
+h2 { text-align: center; color: #f0c040; }
+h3 { color: #e0d5b7; margin: 10px 0; }
+input { width: 100%; padding: 12px; font-size: 16px; border-radius: 8px; border: 2px solid #4a7c59; background: #0d1f14; color: #e0d5b7; margin: 10px 0; outline: none; }
+input:focus { border-color: #f0c040; }
+button { padding: 12px 20px; font-size: 16px; border: none; border-radius: 8px; background: #c8922a; color: #1a1a1a; cursor: pointer; margin: 5px; font-weight: bold; }
+button:active { background: #a07020; }
+#login-screen, #game-screen, #finish-screen { flex: 1; display: flex; flex-direction: column; }
+#lobby { margin-top: 15px; }
+#player-list { list-style: none; padding: 0; }
+#player-list li { padding: 8px 12px; background: rgba(255,255,255,0.05); margin: 4px 0; border-radius: 6px; border-left: 3px solid #4a7c59; }
+#top-bar { background: rgba(0,0,0,0.4); border-radius: 10px; padding: 10px; margin-bottom: 8px; display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 5px; }
+#status { width: 100%; text-align: center; font-weight: bold; color: #f0c040; padding: 5px; }
+#opponents-area { display: flex; flex-wrap: wrap; justify-content: center; gap: 6px; margin-bottom: 8px; }
+.opponent { background: rgba(0,0,0,0.3); border-radius: 8px; padding: 6px 10px; text-align: center; min-width: 80px; }
+.opponent .name { font-weight: bold; font-size: 14px; }
+.opponent .count { font-size: 12px; color: #a0a0a0; }
+.opponent.active { border: 2px solid #f0c040; }
+#table-area { flex: 1; display: flex; align-items: center; justify-content: center; min-height: 140px; background: rgba(0,0,0,0.2); border-radius: 12px; margin-bottom: 8px; padding: 8px; }
+#table { display: flex; flex-wrap: wrap; justify-content: center; gap: 6px; }
+#my-area { background: rgba(0,0,0,0.4); border-radius: 12px; padding: 8px; }
+#my-name { text-align: center; font-weight: bold; margin-bottom: 5px; }
+#my-hand { display: flex; flex-wrap: wrap; justify-content: center; gap: 4px; min-height: 80px; margin-bottom: 8px; }
+#actions { display: flex; flex-wrap: wrap; justify-content: center; gap: 4px; }
+.card { width: 55px; height: 80px; background: #fafafa; border-radius: 6px; display: inline-flex; flex-direction: column; justify-content: space-between; padding: 4px 5px; cursor: pointer; font-weight: bold; font-size: 13px; box-shadow: 1px 2px 4px rgba(0,0,0,0.4); border: 2px solid #ccc; }
+.card.selected { border: 3px solid #f0c040; transform: translateY(-8px); box-shadow: 0 6px 12px rgba(0,0,0,0.5); }
+.card.red { color: #c0392b; }
+.card.black { color: #1a1a1a; }
+.card .rank { align-self: flex-start; }
+.card .suit { align-self: flex-end; font-size: 18px; }
+.table-pair { display: flex; gap: 4px; align-items: center; }
+.table-pair .arrow { color: #f0c040; font-size: 18px; }
+.target-selected { border: 3px solid #e74c3c !important; transform: translateY(-5px); }
+#finish-screen { text-align: center; justify-content: center; align-items: center; gap: 20px; display: none; }
+#ranking { margin: 10px 0; font-size: 16px; color: #f0c040; }

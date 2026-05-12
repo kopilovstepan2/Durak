@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=no">
+    <title>Дурак</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div id="app">
+        <div id="login-screen">
+            <h1>Дурак</h1>
+            <input type="text" id="playerId" placeholder="Ваше имя" maxlength="20"><br>
+            <button onclick="joinGame()">Войти в игру</button>
+            <button onclick="checkServer()" style="background:#555;color:#ccc;font-size:12px;">Проверить сервер</button>
+            <hr>
+            <div id="lobby">
+                <h3>Игроки в лобби:</h3>
+                <ul id="player-list"><li style="color:#aaa;">Загрузка...</li></ul>
+                <div id="lobby-status"><p style="color:#aaa;">Подключение к серверу...</p></div>
+                <button id="start-btn" onclick="startGame()" style="display:none;">Начать игру</button>
+                <div id="games-count"></div>
+            </div>
+            <div id="server-debug" style="margin-top:10px;padding:8px;background:rgba(0,0,0,0.5);border-radius:6px;font-size:11px;color:#aaa;display:none;"></div>
+        </div>
+        <div id="game-screen" style="display:none">
+            <div id="top-bar"><div>Козырь: <span id="trump"></span></div><div>Колода: <span id="deck-count"></span></div><div id="status"></div></div>
+            <div id="opponents-area"></div>
+            <div id="table-area"><div id="table"></div></div>
+            <div id="my-area"><div id="my-name"></div><div id="my-hand"></div><div id="actions"></div></div>
+        </div>
+        <div id="finish-screen" style="display:none"><h2 id="finish-message"></h2><div id="ranking"></div><button onclick="resetGame()">Новая игра</button></div>
+    </div>
+    <script src="game.js"></script>
+</body>
+</html>
